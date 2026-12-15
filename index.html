@@ -91,7 +91,7 @@
 
     var FB_RE = /firebaseio\.com|firebasedatabase\.app/i;
     var MAX_CONCURRENT = 4;      // Tối đa 4 kết nối Firebase chạy cùng lúc
-    var TIMEOUT_MS = 12000;      // Tự ngắt sau 12 giây nếu mạng treo
+    var TIMEOUT_MS = 45000;      // Tự ngắt sau 12 giây nếu mạng treo
     var activeCount = 0;
     var queue = [];
     var inflightGets = Object.create(null);
